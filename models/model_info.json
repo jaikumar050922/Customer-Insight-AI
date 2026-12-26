@@ -1,0 +1,35 @@
+{
+    "best_model": "Logistic Regression",
+    "accuracy": 0.6771302644466209,
+    "macro_f1": 0.6592206832040353,
+    "training_reviews": 81722,
+    "testing_reviews": 20420,
+    "classes": [
+        "negative",
+        "neutral",
+        "positive"
+    ],
+    "comparison": [
+        {
+            "Model": "Logistic Regression",
+            "Accuracy": 0.6771302644466209,
+            "Precision": 0.6560794363816909,
+            "Recall": 0.6659226219295858,
+            "F1 Score": 0.6592206832040353
+        },
+        {
+            "Model": "Multinomial Naive Bayes",
+            "Accuracy": 0.6558276199804114,
+            "Precision": 0.6775614424366893,
+            "Recall": 0.5736764354645508,
+            "F1 Score": 0.5866076577010705
+        },
+        {
+            "Model": "Linear SVM",
+            "Accuracy": 0.6729676787463271,
+            "Precision": 0.6497983729687532,
+            "Recall": 0.6458862778858571,
+            "F1 Score": 0.6476552356247466
+        }
+    ]
+}
